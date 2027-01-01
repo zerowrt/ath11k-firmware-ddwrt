@@ -22,3 +22,7 @@ WCN6855 保留上游 `hw2.1 -> hw2.0` 目录映射。
 各硬件目录均提供 `fw_version.txt`。可识别的版本与固件内嵌
 `QC_IMAGE_VERSION_STRING` 核对；QCN9074 修正了上游文本中的过期版本号。
 QCN6122 仅包含 M3 载荷，其版本沿用已有来源元数据，文件中已注明这一限制。
+
+## 来源与署名
+
+本仓库固件镜像自 [VIKINGYFY/ath11k-firmware-ddwrt](https://github.com/VIKINGYFY/ath11k-firmware-ddwrt)，原始固件来自 DD-WRT（见上文源码地址），感谢 VIKINGYFY 的整理与同步。固件二进制版权归 Qualcomm Technologies, Inc. 所有，许可见 [LICENSE.qca_firmware](LICENSE.qca_firmware)。
